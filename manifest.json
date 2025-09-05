@@ -1,0 +1,7 @@
+{
+    "applicationName": "demoWP6Sept",
+    "entryPoint": "demo-wp6-sept-landing",
+    "componentsDirPath": "web-components",
+    "repository": "https://github.com/axiologicsaas/demoWP6Sept.git",
+    "theme": "default-theme"
+}
